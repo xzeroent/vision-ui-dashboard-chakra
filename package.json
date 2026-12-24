@@ -41,8 +41,8 @@
   },
   "target": "web",
   "scripts": {
-    "start": "node initiate && node initiate && react-scripts start",
-    "build": "node initiate && node initiate && react-scripts build && gulp licenses",
+    "start": "react-scripts start",
+    "build": "react-scripts build && gulp licenses",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
     "deploy": "npm run build",
